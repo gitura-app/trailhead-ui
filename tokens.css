@@ -1,6 +1,7 @@
 :root {
   --surface: #ffffff;
+  --surface-raised: #f9fafb;
   --muted: #6b7280;
-  --accent: #2563eb;
-  --radius: 8px;
+  --accent: #059669;
+  --radius: 12px;
 }

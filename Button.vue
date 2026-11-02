@@ -1,9 +1,9 @@
 <script setup lang="ts">
-defineProps<{ disabled?: boolean }>()
+defineProps<{ disabled?: boolean; variant?: 'solid' | 'ghost' }>()
 </script>
 
 <template>
-  <button class="btn" :disabled="disabled"><slot /></button>
+  <button class="btn" :data-variant="variant ?? 'solid'" :disabled="disabled"><slot /></button>
 </template>
 
 <style scoped>
@@ -12,5 +12,9 @@ defineProps<{ disabled?: boolean }>()
   border-radius: var(--radius);
   background: var(--accent);
   color: white;
+}
+.btn[data-variant='ghost'] {
+  background: transparent;
+  color: var(--accent);
 }
 </style>
